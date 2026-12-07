@@ -1,35 +1,30 @@
 # Manty Malters
 
-A responsive static website for the Manty Malters homebrew club. It uses plain HTML, CSS, and JavaScript and has no build step or server runtime. The same site files can be hosted on GitHub Pages or served from an unprivileged web container behind Traefik.
+A responsive static website for the Manty Malters homebrew club. It uses plain HTML, CSS, and JavaScript. The same files can be served on GitHub Pages or from Caddy behind Traefik.
 
-## Preview
+## Pages and editing
 
-Open `index.html` in a browser, or serve the repository root with any static HTTP server. No package installation is required.
+- The homepage links to meetings, club information, news, recipes, and photos.
+- The recipe library displays BeerXML details in a browser dialog and keeps the original XML download available.
+- Contributors can propose changes in GitHub using repository permissions and pull requests. They do not need access to the host machine.
 
-## Pages and content
+## Local preview
 
-- `index.html`: club overview and main paths into the site.
-- `events.html`: links to the public club calendar and meeting guidance.
-- `news.html`: dated index of 26 historical WordPress posts; full articles remain on the source site for now.
-- `recipes.html`: searchable local index of 13 BeerXML downloads, with links to legacy member and competition recipes.
-- `club-info.html`: dues, published club contacts/resources, pamphlet, and Wisconsin homebrewing links.
-- `about.html`: public club introduction.
-- `photos.html`: link to the original gallery while local photo migration continues.
+Open `index.html` in a browser. For local preview of fetched BeerXML detail views, serve the repository with any static HTTP server; browsers restrict `fetch()` when opening files directly. No package installation or build step is required.
 
-The repository keeps imported BeerXML files under `recipes/beerxml/`. Continue moving article bodies, legacy recipe files, and gallery images into GitHub, preserving recipe attribution and image captions/credits. Do not use remote WordPress image URLs as permanent image sources. Do not publish member-only details or private contact/calendar information.
+## Serve with Caddy behind Traefik
 
-## Editing through GitHub
+1. Create a `.env` file from `.env.example` and set the public domain, Traefik network, entrypoint, and certificate resolver to match your existing proxy.
+2. Ensure the named external Docker network already exists. It is normally created when Traefik is installed.
+3. From this repository directory, start the site with `docker compose up -d`.
+4. Traefik terminates HTTPS and routes the hostname to Caddy on the internal Docker network. The site container exposes no host ports, runs as UID/GID 10001, has a read-only filesystem and repository mount, drops Linux capabilities, and uses a writable temporary directory only.
 
-Contributors can edit files in GitHub or submit a branch/pull request for review. They only need repository permissions; they do not need shell or root access to the Linux host. Keep content in the repository and use relative paths for local assets so the site works at both a domain root and a GitHub Pages project path.
+The compose file is for serving the site after a repository checkout. A deployment process still needs permission to update that checkout when approved GitHub changes are merged. That can be set up independently with a read-only deploy credential or deployment automation; contributors only need GitHub access. Do not store deployment credentials in this public repository.
 
-## Hosting behind Traefik
+Caddy's file server hides Git metadata and repository setup files. Do not place secrets in the repository.
 
-No Traefik-specific code is needed in the site. A deployment can serve these static files from a small web-server container attached to Traefik’s network. For GitHub-based updates, configure the host or deployment automation to fetch approved changes from the repository using a read-only deploy credential and run the web container as an unprivileged user. Keep Docker/Traefik configuration and deployment secrets outside the public website repository. The exact compose labels, domain, TLS resolver, and update mechanism depend on the host setup and are intentionally not hard-coded here.
+## Content status
 
-## Calendar
+The site has 13 local BeerXML recipes and an index of 26 dated news posts. The news page currently preserves titles and dates; full post bodies and images are still being migrated into local files. The complete photo archive, member recipe book, club pamphlet, and current officer information also need to be imported before the old hosting is retired. Until then, these are clearly marked as migration work and the pages do not depend on links to the old site.
 
-The current public calendar and subscribe links are on `events.html`. The homepage calendar embed remains configurable in `script.js` through `CALENDAR_EMBED_URL`. Only use a public club calendar URL; never commit credentials or a private calendar identifier.
-
-## Migration notes
-
-The new site currently indexes the 26 source posts and includes 13 local recipe downloads. The original WordPress archive is still the source for full post bodies, several recipe collections, and all historical gallery images. Reconcile content and media against WordPress before switching the primary domain.
+Only publish information intended for the public. Preserve recipe attribution and photo credits when migrating content. Do not invent current meeting details, officers, venues, or calendar identifiers.
