@@ -1,0 +1,398 @@
+<?xml version="1.0" encoding="ISO-8859-1"?><RECIPES>
+<RECIPE>
+ <NAME>Mystery Lavender Berliner</NAME>
+ <VERSION>1</VERSION>
+ <TYPE>All Grain</TYPE>
+ <BREWER>Brent Wilkerson</BREWER>
+ <ASST_BREWER></ASST_BREWER>
+ <BATCH_SIZE>22.7126016</BATCH_SIZE>
+ <BOIL_SIZE>29.9837886</BOIL_SIZE>
+ <BOIL_TIME>60.0000000</BOIL_TIME>
+ <EFFICIENCY>70.0000000</EFFICIENCY>
+ <HOPS>
+<HOP>
+ <NAME>Mosaic American Noble</NAME>
+ <VERSION>1</VERSION>
+ <ORIGIN>U.S.</ORIGIN>
+ <ALPHA>2.9000000</ALPHA>
+ <AMOUNT>0.0141748</AMOUNT>
+ <USE>Boil</USE>
+ <TIME>60.0000000</TIME>
+ <NOTES>	
+The leafy part of the hop cone (bract and strig) which has had most of the lupulin removed resulting in a de-bittered hop.
+
+Average Alpha: 2.9%
+Typically used in Pilsner, Kolsch, Blonde, and sour styles
+Packaged in nitrogen flushed, oxygen barrier bag. Stored in freezers.</NOTES>
+ <TYPE>Bittering</TYPE>
+ <FORM>Pellet</FORM>
+ <BETA>2.0000000</BETA>
+ <HSI>15.0000000</HSI>
+ <DISPLAY_AMOUNT>0.50 oz</DISPLAY_AMOUNT>
+ <INVENTORY>0.00 oz</INVENTORY>
+ <DISPLAY_TIME>60.0 min</DISPLAY_TIME>
+</HOP>
+<HOP>
+ <NAME>Mosaic American Noble</NAME>
+ <VERSION>1</VERSION>
+ <ORIGIN>U.S.</ORIGIN>
+ <ALPHA>2.9000000</ALPHA>
+ <AMOUNT>0.0141748</AMOUNT>
+ <USE>Boil</USE>
+ <TIME>5.0000000</TIME>
+ <NOTES>	
+The leafy part of the hop cone (bract and strig) which has had most of the lupulin removed resulting in a de-bittered hop.
+
+Average Alpha: 2.9%
+Typically used in Pilsner, Kolsch, Blonde, and sour styles
+Packaged in nitrogen flushed, oxygen barrier bag. Stored in freezers.</NOTES>
+ <TYPE>Bittering</TYPE>
+ <FORM>Pellet</FORM>
+ <BETA>2.0000000</BETA>
+ <HSI>15.0000000</HSI>
+ <DISPLAY_AMOUNT>0.50 oz</DISPLAY_AMOUNT>
+ <INVENTORY>0.00 oz</INVENTORY>
+ <DISPLAY_TIME>5.0 min</DISPLAY_TIME>
+</HOP>
+</HOPS>
+
+ <FERMENTABLES>
+<FERMENTABLE>
+ <NAME>Pilsen Malt 2-Row (Briess)</NAME>
+ <VERSION>1</VERSION>
+ <TYPE>Grain</TYPE>
+ <AMOUNT>1.5875720</AMOUNT>
+ <YIELD>80.5000000</YIELD>
+ <COLOR>1.0000000</COLOR>
+ <ADD_AFTER_BOIL>FALSE</ADD_AFTER_BOIL>
+ <ORIGIN>US</ORIGIN>
+ <SUPPLIER>Briess</SUPPLIER>
+ <NOTES>FLAVOR: Subtle Malty, Delicately Sweet
+Very light colored base malt.
+Produces exceptionally clear, crisp wort.
+Pilsen Malt has a slightly lower protein level than 2-Row Brewers Malt.</NOTES>
+ <COARSE_FINE_DIFF>2.0000000</COARSE_FINE_DIFF>
+ <MOISTURE>4.5000000</MOISTURE>
+ <DIASTATIC_POWER>130.0000000</DIASTATIC_POWER>
+ <PROTEIN>11.3000000</PROTEIN>
+ <MAX_IN_BATCH>100.0000000</MAX_IN_BATCH>
+ <RECOMMEND_MASH>TRUE</RECOMMEND_MASH>
+ <IBU_GAL_PER_LB>0.0000000</IBU_GAL_PER_LB>
+ <DISPLAY_AMOUNT>3 lbs 8.0 oz</DISPLAY_AMOUNT>
+ <INVENTORY>0.0 oz</INVENTORY>
+ <POTENTIAL>1.0370300</POTENTIAL>
+ <DISPLAY_COLOR>1.0 SRM</DISPLAY_COLOR>
+ <EXTRACT_SUBSTITUTE>LME Pilsen Light (Briess)</EXTRACT_SUBSTITUTE>
+</FERMENTABLE>
+<FERMENTABLE>
+ <NAME>Wheat - White Malt (Briess)</NAME>
+ <VERSION>1</VERSION>
+ <TYPE>Grain</TYPE>
+ <AMOUNT>1.5875720</AMOUNT>
+ <YIELD>85.0000000</YIELD>
+ <COLOR>2.3000000</COLOR>
+ <ADD_AFTER_BOIL>FALSE</ADD_AFTER_BOIL>
+ <ORIGIN>US</ORIGIN>
+ <SUPPLIER>Briess</SUPPLIER>
+ <NOTES>FLAVOR: Creamy, Sweet, Malty, Wheat, Floury
+Imparts malty flavor not obtainable from raw wheat.
+Use with rice hulls to improve lautering and help prevent stuck mash.
+White Wheat Malt contributes to foam production and foam stability.</NOTES>
+ <COARSE_FINE_DIFF>1.0000000</COARSE_FINE_DIFF>
+ <MOISTURE>4.0000000</MOISTURE>
+ <DIASTATIC_POWER>145.0000000</DIASTATIC_POWER>
+ <PROTEIN>14.5000000</PROTEIN>
+ <MAX_IN_BATCH>100.0000000</MAX_IN_BATCH>
+ <RECOMMEND_MASH>TRUE</RECOMMEND_MASH>
+ <IBU_GAL_PER_LB>0.0000000</IBU_GAL_PER_LB>
+ <DISPLAY_AMOUNT>3 lbs 8.0 oz</DISPLAY_AMOUNT>
+ <INVENTORY>0.0 oz</INVENTORY>
+ <POTENTIAL>1.0391000</POTENTIAL>
+ <DISPLAY_COLOR>2.3 SRM</DISPLAY_COLOR>
+ <EXTRACT_SUBSTITUTE>DME Wheat Bavarian (Briess)</EXTRACT_SUBSTITUTE>
+</FERMENTABLE>
+<FERMENTABLE>
+ <NAME>Acid Malt</NAME>
+ <VERSION>1</VERSION>
+ <TYPE>Grain</TYPE>
+ <AMOUNT>0.2267960</AMOUNT>
+ <YIELD>58.7000000</YIELD>
+ <COLOR>3.0000000</COLOR>
+ <ADD_AFTER_BOIL>FALSE</ADD_AFTER_BOIL>
+ <ORIGIN>Germany</ORIGIN>
+ <SUPPLIER></SUPPLIER>
+ <NOTES>Acid malt contains acids from natural lactic acids.  Used by German brewers to adjust malt PH without chemicals to adhere to German purity laws.  Also enhances the head retention. </NOTES>
+ <COARSE_FINE_DIFF>1.5000000</COARSE_FINE_DIFF>
+ <MOISTURE>4.0000000</MOISTURE>
+ <DIASTATIC_POWER>0.0000000</DIASTATIC_POWER>
+ <PROTEIN>6.0000000</PROTEIN>
+ <MAX_IN_BATCH>10.0000000</MAX_IN_BATCH>
+ <RECOMMEND_MASH>TRUE</RECOMMEND_MASH>
+ <IBU_GAL_PER_LB>0.0000000</IBU_GAL_PER_LB>
+ <DISPLAY_AMOUNT>8.0 oz</DISPLAY_AMOUNT>
+ <INVENTORY>0.0 oz</INVENTORY>
+ <POTENTIAL>1.0270020</POTENTIAL>
+ <DISPLAY_COLOR>3.0 SRM</DISPLAY_COLOR>
+ <EXTRACT_SUBSTITUTE>Pale Liquid Extract</EXTRACT_SUBSTITUTE>
+</FERMENTABLE>
+<FERMENTABLE>
+ <NAME>Melanoidin (BestM&#228;lz)</NAME>
+ <VERSION>1</VERSION>
+ <TYPE>Grain</TYPE>
+ <AMOUNT>0.1133980</AMOUNT>
+ <YIELD>71.7400000</YIELD>
+ <COLOR>35.5329949</COLOR>
+ <ADD_AFTER_BOIL>FALSE</ADD_AFTER_BOIL>
+ <ORIGIN>Germany</ORIGIN>
+ <SUPPLIER>BestM&#228;lz</SUPPLIER>
+ <NOTES>BEST Melanoidin contains a particularly large amount of dextrins. It gives the beer a strong flavor and a reddish color. The full-bodied nature of the beer is enhanced.
+
+It is produced according to a special kilning process. Without any problems can it be used in percentages of up to 50% despite its strongly coloring impact.</NOTES>
+ <COARSE_FINE_DIFF>1.5000000</COARSE_FINE_DIFF>
+ <MOISTURE>4.0000000</MOISTURE>
+ <DIASTATIC_POWER>150.0000000</DIASTATIC_POWER>
+ <PROTEIN>10.0000000</PROTEIN>
+ <MAX_IN_BATCH>50.0000000</MAX_IN_BATCH>
+ <RECOMMEND_MASH>FALSE</RECOMMEND_MASH>
+ <IBU_GAL_PER_LB>0.0000000</IBU_GAL_PER_LB>
+ <DISPLAY_AMOUNT>4.0 oz</DISPLAY_AMOUNT>
+ <INVENTORY>0.0 oz</INVENTORY>
+ <POTENTIAL>1.0330004</POTENTIAL>
+ <DISPLAY_COLOR>35.5 SRM</DISPLAY_COLOR>
+ <EXTRACT_SUBSTITUTE></EXTRACT_SUBSTITUTE>
+</FERMENTABLE>
+</FERMENTABLES>
+
+ <MISCS>
+<MISC>
+ <NAME>Lavender</NAME>
+ <VERSION>1</VERSION>
+ <TYPE>Spice</TYPE>
+ <USE>Boil</USE>
+ <AMOUNT>0.021262</AMOUNT>
+ <TIME>0.00</TIME>
+ <AMOUNT_IS_WEIGHT>TRUE</AMOUNT_IS_WEIGHT>
+ <USE_FOR></USE_FOR>
+ <NOTES>Lavender has a sweet, floral aroma with a hint of mint and citrus. The flavor matches that aroma with just a touch of bitterness.</NOTES>
+ <DISPLAY_AMOUNT>0.75 oz</DISPLAY_AMOUNT>
+ <INVENTORY>0.00 oz</INVENTORY>
+ <DISPLAY_TIME>0.0 mins</DISPLAY_TIME>
+ <BATCH_SIZE>5.00 gal</BATCH_SIZE>
+</MISC>
+</MISCS>
+
+ <YEASTS>
+<YEAST>
+ <NAME>SafAle German Ale</NAME>
+ <VERSION>1</VERSION>
+ <TYPE>Ale</TYPE>
+ <FORM>Dry</FORM>
+ <AMOUNT>0.0236590</AMOUNT>
+ <AMOUNT_IS_WEIGHT>FALSE</AMOUNT_IS_WEIGHT>
+ <LABORATORY>DCL/Fermentis</LABORATORY>
+ <PRODUCT_ID>K-97</PRODUCT_ID>
+ <MIN_TEMPERATURE>15.0000000</MIN_TEMPERATURE>
+ <MAX_TEMPERATURE>24.0000000</MAX_TEMPERATURE>
+ <FLOCCULATION>Medium</FLOCCULATION>
+ <ATTENUATION>73.0000000</ATTENUATION>
+ <NOTES>Low sedimentation yeast, sometimes used in open fermentation. Good for wheat beers, weizens and light ales.</NOTES>
+ <BEST_FOR>High attenuation ales, wheat beers and weizens.</BEST_FOR>
+ <MAX_REUSE>5</MAX_REUSE>
+ <TIMES_CULTURED>0</TIMES_CULTURED>
+ <ADD_TO_SECONDARY>FALSE</ADD_TO_SECONDARY>
+ <DISPLAY_AMOUNT>23.66 ml</DISPLAY_AMOUNT>
+ <DISP_MIN_TEMP>59.0 F</DISP_MIN_TEMP>
+ <DISP_MAX_TEMP>75.2 F</DISP_MAX_TEMP>
+ <INVENTORY>0.0 pkg</INVENTORY>
+ <CULTURE_DATE>14 Jun 2003</CULTURE_DATE>
+</YEAST>
+<YEAST>
+ <NAME>WildBrew Sour Pitch</NAME>
+ <VERSION>1</VERSION>
+ <TYPE>Ale</TYPE>
+ <FORM>Dry</FORM>
+ <AMOUNT>0.0000000</AMOUNT>
+ <AMOUNT_IS_WEIGHT>FALSE</AMOUNT_IS_WEIGHT>
+ <LABORATORY>Lallemand</LABORATORY>
+ <PRODUCT_ID></PRODUCT_ID>
+ <MIN_TEMPERATURE>30.0000000</MIN_TEMPERATURE>
+ <MAX_TEMPERATURE>40.0000000</MAX_TEMPERATURE>
+ <FLOCCULATION>Medium</FLOCCULATION>
+ <ATTENUATION>80.0000000</ATTENUATION>
+ <NOTES>WildBrew&#8482; Sour Pitch is a ready-to-use, high-performance, and high-purity lactic acid bacteria specifically selected for its ability to produce a wide range of sour beer styles.
+
+WildBrew&#8482; Sour Pitch produces a clean and balanced citrus flavor profile typical of both traditional and modern sour beer styles. When inoculated at optimal temperature and the right conditions, it is a powerful, safe and easy way to handle bacteria for various beer souring techniques, such as a typical kettle souring process.
+
+Styles which can be brewed with WildBrew&#8482; Sour Pitch include, but are not limited to, Berliner Weisse, Gose, lambic-style, American Wild, and Sour IPA. WildBrew&#8482; Sour Pitch will deliver unmatched consistency, effortless application, fully assured performance and unparalleled purity for brewing the sour beer style of your choice.</NOTES>
+ <BEST_FOR>Berliner Weisse, Gose, lambic-style, American Wild, and Sour IPA</BEST_FOR>
+ <MAX_REUSE>5</MAX_REUSE>
+ <TIMES_CULTURED>0</TIMES_CULTURED>
+ <ADD_TO_SECONDARY>FALSE</ADD_TO_SECONDARY>
+ <DISPLAY_AMOUNT>0.00 ml</DISPLAY_AMOUNT>
+ <DISP_MIN_TEMP>86.0 F</DISP_MIN_TEMP>
+ <DISP_MAX_TEMP>104.0 F</DISP_MAX_TEMP>
+ <INVENTORY>0.0 pkg</INVENTORY>
+ <CULTURE_DATE>26 Jun 2021</CULTURE_DATE>
+</YEAST>
+</YEASTS>
+
+ 
+ <STYLE>
+ <NAME>Berliner Weisse</NAME>
+ <VERSION>1</VERSION>
+ <CATEGORY>European Sour Ale</CATEGORY>
+ <CATEGORY_NUMBER>23</CATEGORY_NUMBER>
+ <STYLE_LETTER>A</STYLE_LETTER>
+ <STYLE_GUIDE>BJCP 2015</STYLE_GUIDE>
+ <TYPE>Ale</TYPE>
+ <OG_MIN>1.0280000</OG_MIN>
+ <OG_MAX>1.0320000</OG_MAX>
+ <FG_MIN>1.0030000</FG_MIN>
+ <FG_MAX>1.0060000</FG_MAX>
+ <IBU_MIN>3.0000000</IBU_MIN>
+ <IBU_MAX>8.0000000</IBU_MAX>
+ <COLOR_MIN>2.0000000</COLOR_MIN>
+ <COLOR_MAX>3.0000000</COLOR_MAX>
+ <CARB_MIN>2.6000000</CARB_MIN>
+ <CARB_MAX>4.4000000</CARB_MAX>
+ <ABV_MAX>3.8000000</ABV_MAX>
+ <ABV_MIN>2.8000000</ABV_MIN>
+ <NOTES>A very pale, refreshing, low-alcohol German wheat beer with a clean lactic sourness and a very high carbonation level. A light bread dough malt flavor supports the sourness, which shouldn&#8217;t seem artificial. Any Brettanomyces funk is restrained. History: A regional specialty of Berlin; referred to by Napoleon&#39;s troops in 1809 as &#8220;the Champagne of the North&#8221; due to its lively and elegant character. At one point, it was smoked and there used to be M&#228;rzen-strength (14 &#176;P) version. Increasingly rare in German, but some American craft breweries now regularly produce the style. Style Comparison: Compared to a lambic, is generally not as acidic and has a clean lactic sourness with restrained to below sensory threshold funk. Also lower in alcohol content.</NOTES>
+ <PROFILE>Aroma: A sharply sour character is dominant (moderate to moderately-high). Can have up to a moderately fruity character (often lemony or tart apple). The fruitiness may increase with age and a light flowery character may develop. No hop aroma. The wheat may present as uncooked bread dough in fresher versions; combined with the acidity, may suggest sourdough bread. May optionally have a restrained funky Brettanomyces character. Appearance: Very pale straw in color. Clarity ranges from clear to somewhat hazy. Large, dense, white head with poor retention. Always effervescent. Flavor: Clean lactic sourness dominates and can be quite strong. Some complementary doughy, bready or grainy wheat flavor is generally noticeable. Hop bitterness is undetectable; sourness provides the balance rather than hops. Never vinegary. A restrained citrusy-lemony or tart apple fruitiness may be detected. Very dry finish. Balance dominated by sourness, but some malt flavor should be present. No hop flavor. May optionally have a restrained funky Brettanomyces character.  Mouthfeel: Light body. Very high carbonation. No sensation of alcohol. Crisp, juicy acidity. Comments: In Germany, it is classified as a Schankbier denoting a small beer of starting gravity in the range 7-8 &#176;P. Often served with the addition of a shot of sugar syrups (mit schuss) flavored with raspberry (himbeer), woodruff (waldmeister), or Caraway schnapps (K&#252;mmel) to counter the substantial sourness. Has been described by some as the most purely refreshing beer in the world.</PROFILE>
+ <INGREDIENTS>Wheat malt content is typically 50% of the grist (as is tradition with all German wheat beers) with the remainder typically being Pilsner malt. A symbiotic fermentation with top-fermenting yeast and Lactobacillus (various strains) provides the sharp sourness, which may be enhanced by blending of beers of different ages during fermentation and by extended cool aging. Hop bitterness is non-existent. Decoction mashing with mash hopping is traditional. German brewing scientists believe that Brettanomyces is essential to get the correct flavor profile, but this character is never strong.</INGREDIENTS>
+ <EXAMPLES>Bayerischer Bahnhof Berliner Style Weisse, Berliner Kindl Weisse, Nodding Head Berliner Weisse, The Bruery Hottenroth</EXAMPLES>
+ <DISPLAY_OG_MIN>1.028 SG</DISPLAY_OG_MIN>
+ <DISPLAY_OG_MAX>1.032 SG</DISPLAY_OG_MAX>
+ <DISPLAY_FG_MIN>1.003 SG</DISPLAY_FG_MIN>
+ <DISPLAY_FG_MAX>1.006 SG</DISPLAY_FG_MAX>
+ <DISPLAY_COLOR_MIN>2.0 SRM</DISPLAY_COLOR_MIN>
+ <DISPLAY_COLOR_MAX>3.0 SRM</DISPLAY_COLOR_MAX>
+ <OG_RANGE>1.028-1.032 SG</OG_RANGE>
+ <FG_RANGE>1.003-1.006 SG</FG_RANGE>
+ <IBU_RANGE>3.0-8.0 IBUs</IBU_RANGE>
+ <CARB_RANGE>2.60-4.40 Vols</CARB_RANGE>
+ <COLOR_RANGE>2.0-3.0 SRM</COLOR_RANGE>
+ <ABV_RANGE>2.80-3.80 %</ABV_RANGE>
+</STYLE>
+
+ <EQUIPMENT>
+ <NAME>Brent&#39;s eBIAB</NAME>
+ <VERSION>1</VERSION>
+ <BOIL_SIZE>29.9837886</BOIL_SIZE>
+ <BATCH_SIZE>22.7126016</BATCH_SIZE>
+ <TUN_VOLUME>55.8351456</TUN_VOLUME>
+ <TUN_WEIGHT>6.8038800</TUN_WEIGHT>
+ <TUN_SPECIFIC_HEAT>0.3000000</TUN_SPECIFIC_HEAT>
+ <TOP_UP_WATER>0.0000000</TOP_UP_WATER>
+ <TRUB_CHILLER_LOSS>1.8927168</TRUB_CHILLER_LOSS>
+ <EVAP_RATE>14.5186744</EVAP_RATE>
+ <BOIL_TIME>60.0000000</BOIL_TIME>
+ <CALC_BOIL_VOLUME>TRUE</CALC_BOIL_VOLUME>
+ <LAUTER_DEADSPACE>0.0000000</LAUTER_DEADSPACE>
+ <TOP_UP_KETTLE>0.0000000</TOP_UP_KETTLE>
+ <HOP_UTILIZATION>100.0000000</HOP_UTILIZATION>
+ <COOLING_LOSS_PCT>4.0000000</COOLING_LOSS_PCT>
+ <NOTES></NOTES>
+ <DISPLAY_BOIL_SIZE>7.92 gal</DISPLAY_BOIL_SIZE>
+ <DISPLAY_BATCH_SIZE>6.00 gal</DISPLAY_BATCH_SIZE>
+ <DISPLAY_TUN_VOLUME>14.75 gal</DISPLAY_TUN_VOLUME>
+ <DISPLAY_TUN_WEIGHT>15 lbs</DISPLAY_TUN_WEIGHT>
+ <DISPLAY_TOP_UP_WATER>0.00 gal</DISPLAY_TOP_UP_WATER>
+ <DISPLAY_TRUB_CHILLER_LOSS>0.50 gal</DISPLAY_TRUB_CHILLER_LOSS>
+ <DISPLAY_LAUTER_DEADSPACE>0.00 gal</DISPLAY_LAUTER_DEADSPACE>
+ <DISPLAY_TOP_UP_KETTLE>0.00 gal</DISPLAY_TOP_UP_KETTLE>
+</EQUIPMENT>
+
+ <MASH>
+ <NAME>BIAB 03 Medium Body (152F)</NAME>
+ <VERSION>1</VERSION>
+ <GRAIN_TEMP>22.2000000</GRAIN_TEMP>
+ <TUN_TEMP>22.2000000</TUN_TEMP>
+ <SPARGE_TEMP>75.6000000</SPARGE_TEMP>
+ <PH>5.2000000</PH>
+ <TUN_WEIGHT>240.0000000</TUN_WEIGHT>
+ <TUN_SPECIFIC_HEAT>0.3000000</TUN_SPECIFIC_HEAT>
+ <EQUIP_ADJUST>TRUE</EQUIP_ADJUST>
+ <NOTES>Brew in a bag method where the full boil volume is mashed within the boil vessel and then the grains are withdrawn at the end of the mash.  No active sparging is required.  This is a medium body beer profile.</NOTES>
+ <DISPLAY_GRAIN_TEMP>72.0 F</DISPLAY_GRAIN_TEMP>
+ <DISPLAY_TUN_TEMP>72.0 F</DISPLAY_TUN_TEMP>
+ <DISPLAY_SPARGE_TEMP>168.1 F</DISPLAY_SPARGE_TEMP>
+ <DISPLAY_TUN_WEIGHT>15 lbs</DISPLAY_TUN_WEIGHT>
+<MASH_STEPS>
+<MASH_STEP>
+ <NAME>Saccharification</NAME>
+ <VERSION>1</VERSION>
+ <TYPE>Infusion</TYPE>
+ <INFUSE_AMOUNT>33.5042419</INFUSE_AMOUNT>
+ <STEP_TIME>60.0000000</STEP_TIME>
+ <STEP_TEMP>66.6666667</STEP_TEMP>
+ <RAMP_TIME>10.0000000</RAMP_TIME>
+ <END_TEMP>66.6666667</END_TEMP>
+ <DESCRIPTION>Add 8.85 gal of water at 159.1 F</DESCRIPTION>
+ <WATER_GRAIN_RATIO>4.568 qt/lb</WATER_GRAIN_RATIO>
+ <DECOCTION_AMT>0.00 gal</DECOCTION_AMT>
+ <INFUSE_TEMP>159.1 F</INFUSE_TEMP>
+ <DISPLAY_STEP_TEMP>152.0 F</DISPLAY_STEP_TEMP>
+ <DISPLAY_INFUSE_AMT>8.85 gal</DISPLAY_INFUSE_AMT>
+</MASH_STEP>
+<MASH_STEP>
+ <NAME>Mash Out</NAME>
+ <VERSION>1</VERSION>
+ <TYPE>Temperature</TYPE>
+ <INFUSE_AMOUNT>0.0000000</INFUSE_AMOUNT>
+ <STEP_TIME>10.0000000</STEP_TIME>
+ <STEP_TEMP>75.5555556</STEP_TEMP>
+ <RAMP_TIME>7.0000000</RAMP_TIME>
+ <END_TEMP>75.5555556</END_TEMP>
+ <DESCRIPTION>Heat to 168.0 F over 7 min</DESCRIPTION>
+ <WATER_GRAIN_RATIO>4.568 qt/lb</WATER_GRAIN_RATIO>
+ <DECOCTION_AMT>0.00 gal</DECOCTION_AMT>
+ <INFUSE_TEMP>120.0 F</INFUSE_TEMP>
+ <DISPLAY_STEP_TEMP>168.0 F</DISPLAY_STEP_TEMP>
+ <DISPLAY_INFUSE_AMT>0.00 gal</DISPLAY_INFUSE_AMT>
+</MASH_STEP>
+</MASH_STEPS>
+
+</MASH>
+
+ <NOTES></NOTES>
+ <TASTE_NOTES></TASTE_NOTES>
+ <TASTE_RATING>30.0000000</TASTE_RATING>
+ <OG>1.0460000</OG>
+ <FG>1.0100000</FG>
+ <CARBONATION>2.3000000</CARBONATION>
+ <FERMENTATION_STAGES>1</FERMENTATION_STAGES>
+ <PRIMARY_AGE>14.0000000</PRIMARY_AGE>
+ <PRIMARY_TEMP>19.4444444</PRIMARY_TEMP>
+ <SECONDARY_AGE>10.0000000</SECONDARY_AGE>
+ <SECONDARY_TEMP>18.3333333</SECONDARY_TEMP>
+ <TERTIARY_AGE>7.0000000</TERTIARY_AGE>
+ <AGE>30.0000000</AGE>
+ <AGE_TEMP>18.3333333</AGE_TEMP>
+ <CARBONATION_USED>Keg with 12.54 PSI</CARBONATION_USED>
+ <FORCED_CARBONATION>FALSE</FORCED_CARBONATION>
+ <PRIMING_SUGAR_NAME>Forced Carbonation</PRIMING_SUGAR_NAME>
+ <PRIMING_SUGAR_EQUIV>1.0000000</PRIMING_SUGAR_EQUIV>
+ <KEG_PRIMING_FACTOR>0.5000000</KEG_PRIMING_FACTOR>
+ <CARBONATION_TEMP>7.2222222</CARBONATION_TEMP>
+ <DISPLAY_CARB_TEMP>45.0 F</DISPLAY_CARB_TEMP>
+ <DATE>26 Jun 2021</DATE>
+ <EST_OG>1.034 SG</EST_OG>
+ <EST_FG>1.008 SG</EST_FG>
+ <EST_COLOR>3.4 SRM</EST_COLOR>
+ <IBU>6.2 IBUs</IBU>
+ <IBU_METHOD>Tinseth</IBU_METHOD>
+ <EST_ABV>3.3 %</EST_ABV>
+ <ABV>4.7 %</ABV>
+ <ACTUAL_EFFICIENCY>79.8 %</ACTUAL_EFFICIENCY>
+ <CALORIES>151.6 kcal/12oz</CALORIES>
+ <DISPLAY_BATCH_SIZE>6.00 gal</DISPLAY_BATCH_SIZE>
+ <DISPLAY_BOIL_SIZE>7.92 gal</DISPLAY_BOIL_SIZE>
+ <DISPLAY_OG>1.046 SG</DISPLAY_OG>
+ <DISPLAY_FG>1.010 SG</DISPLAY_FG>
+ <DISPLAY_PRIMARY_TEMP>67.0 F</DISPLAY_PRIMARY_TEMP>
+ <DISPLAY_SECONDARY_TEMP>65.0 F</DISPLAY_SECONDARY_TEMP>
+ <DISPLAY_TERTIARY_TEMP>65.0 F</DISPLAY_TERTIARY_TEMP>
+ <DISPLAY_AGE_TEMP>65.0 F</DISPLAY_AGE_TEMP>
+</RECIPE>
+</RECIPES>

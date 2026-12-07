@@ -1,0 +1,394 @@
+<?xml version="1.0" encoding="ISO-8859-1"?><RECIPES>
+<RECIPE>
+ <NAME>Vallhund Gotlandsdricka</NAME>
+ <VERSION>1</VERSION>
+ <TYPE>All Grain</TYPE>
+ <BREWER>Brian Lesperance</BREWER>
+ <ASST_BREWER></ASST_BREWER>
+ <BATCH_SIZE>19.8735264</BATCH_SIZE>
+ <BOIL_SIZE>23.5800968</BOIL_SIZE>
+ <BOIL_TIME>30.0000000</BOIL_TIME>
+ <EFFICIENCY>70.0000000</EFFICIENCY>
+ <HOPS>
+<HOP>
+ <NAME>Fuggle, U.S.</NAME>
+ <VERSION>1</VERSION>
+ <ORIGIN>U.S.</ORIGIN>
+ <ALPHA>3.3000000</ALPHA>
+ <AMOUNT>0.0283495</AMOUNT>
+ <USE>First Wort</USE>
+ <TIME>45.0000000</TIME>
+ <NOTES>This classic English aroma variety has long been grown in both Oregon and Washington. It has a typical English aroma and contributes a balanced bitterness. Fuggle is very suitable for English and American-style Ales. Mild wood and fruit characteristics.
+
+Used for: English Ales
+Substitutions: Willamette, UK Fuggle, Styrian Golding</NOTES>
+ <TYPE>Aroma</TYPE>
+ <FORM>Leaf</FORM>
+ <BETA>1.7000000</BETA>
+ <HSI>37.0000000</HSI>
+ <DISPLAY_AMOUNT>1.000 oz</DISPLAY_AMOUNT>
+ <INVENTORY>0.000 oz</INVENTORY>
+ <DISPLAY_TIME>45.0 min</DISPLAY_TIME>
+</HOP>
+</HOPS>
+
+ <FERMENTABLES>
+<FERMENTABLE>
+ <NAME>Brewers Malt 2-Row (Briess)</NAME>
+ <VERSION>1</VERSION>
+ <TYPE>Grain</TYPE>
+ <AMOUNT>1.8143680</AMOUNT>
+ <YIELD>80.5000000</YIELD>
+ <COLOR>1.8000000</COLOR>
+ <ADD_AFTER_BOIL>FALSE</ADD_AFTER_BOIL>
+ <ORIGIN>US</ORIGIN>
+ <SUPPLIER>Briess</SUPPLIER>
+ <NOTES>Flavor:Mild Malty
+Smoother, less grainy flavor than 6-row</NOTES>
+ <COARSE_FINE_DIFF>1.0000000</COARSE_FINE_DIFF>
+ <MOISTURE>4.0000000</MOISTURE>
+ <DIASTATIC_POWER>140.0000000</DIASTATIC_POWER>
+ <PROTEIN>12.0000000</PROTEIN>
+ <MAX_IN_BATCH>100.0000000</MAX_IN_BATCH>
+ <RECOMMEND_MASH>TRUE</RECOMMEND_MASH>
+ <IBU_GAL_PER_LB>0.0000000</IBU_GAL_PER_LB>
+ <DISPLAY_AMOUNT>4 lbs</DISPLAY_AMOUNT>
+ <INVENTORY>0.0 oz</INVENTORY>
+ <POTENTIAL>1.0370300</POTENTIAL>
+ <DISPLAY_COLOR>1.8 SRM</DISPLAY_COLOR>
+ <EXTRACT_SUBSTITUTE>DME Golden Light (Briess)</EXTRACT_SUBSTITUTE>
+</FERMENTABLE>
+<FERMENTABLE>
+ <NAME>Pilsner Malt (Rahr)</NAME>
+ <VERSION>1</VERSION>
+ <TYPE>Grain</TYPE>
+ <AMOUNT>1.8143680</AMOUNT>
+ <YIELD>80.0000000</YIELD>
+ <COLOR>1.7000000</COLOR>
+ <ADD_AFTER_BOIL>FALSE</ADD_AFTER_BOIL>
+ <ORIGIN>U.S.</ORIGIN>
+ <SUPPLIER>Rahr</SUPPLIER>
+ <NOTES>A high-quality, economical pilsner malt from Rahr Malting. A bit lighter in color and lower in total protein than Rahr&#39;s standard 2-row. Can make up to 100% of the grist for a very pale beer. Great for lagers.</NOTES>
+ <COARSE_FINE_DIFF>1.5000000</COARSE_FINE_DIFF>
+ <MOISTURE>4.0000000</MOISTURE>
+ <DIASTATIC_POWER>120.0000000</DIASTATIC_POWER>
+ <PROTEIN>11.7000000</PROTEIN>
+ <MAX_IN_BATCH>100.0000000</MAX_IN_BATCH>
+ <RECOMMEND_MASH>TRUE</RECOMMEND_MASH>
+ <IBU_GAL_PER_LB>0.0000000</IBU_GAL_PER_LB>
+ <DISPLAY_AMOUNT>4 lbs</DISPLAY_AMOUNT>
+ <INVENTORY>0.0 oz</INVENTORY>
+ <POTENTIAL>1.0368000</POTENTIAL>
+ <DISPLAY_COLOR>1.7 SRM</DISPLAY_COLOR>
+ <EXTRACT_SUBSTITUTE></EXTRACT_SUBSTITUTE>
+</FERMENTABLE>
+<FERMENTABLE>
+ <NAME>Rye, Flaked (Briess)</NAME>
+ <VERSION>1</VERSION>
+ <TYPE>Grain</TYPE>
+ <AMOUNT>0.4535920</AMOUNT>
+ <YIELD>71.0000000</YIELD>
+ <COLOR>4.6000000</COLOR>
+ <ADD_AFTER_BOIL>FALSE</ADD_AFTER_BOIL>
+ <ORIGIN>US</ORIGIN>
+ <SUPPLIER>Briess</SUPPLIER>
+ <NOTES>Use up to 40% as a cereal adjunct in the total grist to create Rye Beer.
+Start at 5-10% and increase in increments of 5% because of the concentrated flavor of Rye Flakes.</NOTES>
+ <COARSE_FINE_DIFF>0.0000000</COARSE_FINE_DIFF>
+ <MOISTURE>9.0000000</MOISTURE>
+ <DIASTATIC_POWER>0.0000000</DIASTATIC_POWER>
+ <PROTEIN>13.0000000</PROTEIN>
+ <MAX_IN_BATCH>0.0000000</MAX_IN_BATCH>
+ <RECOMMEND_MASH>TRUE</RECOMMEND_MASH>
+ <IBU_GAL_PER_LB>0.0000000</IBU_GAL_PER_LB>
+ <DISPLAY_AMOUNT>1 lbs</DISPLAY_AMOUNT>
+ <INVENTORY>0.0 oz</INVENTORY>
+ <POTENTIAL>1.0326600</POTENTIAL>
+ <DISPLAY_COLOR>4.6 SRM</DISPLAY_COLOR>
+ <EXTRACT_SUBSTITUTE>DME Wheat Bavarian (Briess)</EXTRACT_SUBSTITUTE>
+</FERMENTABLE>
+<FERMENTABLE>
+ <NAME>Wheat - White Malt (Briess)</NAME>
+ <VERSION>1</VERSION>
+ <TYPE>Grain</TYPE>
+ <AMOUNT>0.4535920</AMOUNT>
+ <YIELD>85.0000000</YIELD>
+ <COLOR>2.3000000</COLOR>
+ <ADD_AFTER_BOIL>FALSE</ADD_AFTER_BOIL>
+ <ORIGIN>US</ORIGIN>
+ <SUPPLIER>Briess</SUPPLIER>
+ <NOTES>FLAVOR: Creamy, Sweet, Malty, Wheat, Floury
+Imparts malty flavor not obtainable from raw wheat.
+Use with rice hulls to improve lautering and help prevent stuck mash.
+White Wheat Malt contributes to foam production and foam stability.</NOTES>
+ <COARSE_FINE_DIFF>1.0000000</COARSE_FINE_DIFF>
+ <MOISTURE>4.0000000</MOISTURE>
+ <DIASTATIC_POWER>145.0000000</DIASTATIC_POWER>
+ <PROTEIN>14.5000000</PROTEIN>
+ <MAX_IN_BATCH>100.0000000</MAX_IN_BATCH>
+ <RECOMMEND_MASH>TRUE</RECOMMEND_MASH>
+ <IBU_GAL_PER_LB>0.0000000</IBU_GAL_PER_LB>
+ <DISPLAY_AMOUNT>1 lbs</DISPLAY_AMOUNT>
+ <INVENTORY>0.0 oz</INVENTORY>
+ <POTENTIAL>1.0391000</POTENTIAL>
+ <DISPLAY_COLOR>2.3 SRM</DISPLAY_COLOR>
+ <EXTRACT_SUBSTITUTE>DME Wheat Bavarian (Briess)</EXTRACT_SUBSTITUTE>
+</FERMENTABLE>
+<FERMENTABLE>
+ <NAME>Acid Malt</NAME>
+ <VERSION>1</VERSION>
+ <TYPE>Grain</TYPE>
+ <AMOUNT>0.1133980</AMOUNT>
+ <YIELD>58.7000000</YIELD>
+ <COLOR>3.0000000</COLOR>
+ <ADD_AFTER_BOIL>FALSE</ADD_AFTER_BOIL>
+ <ORIGIN>Germany</ORIGIN>
+ <SUPPLIER></SUPPLIER>
+ <NOTES>Acid malt contains acids from natural lactic acids.  Used by German brewers to adjust malt PH without chemicals to adhere to German purity laws.  Also enhances the head retention. </NOTES>
+ <COARSE_FINE_DIFF>1.5000000</COARSE_FINE_DIFF>
+ <MOISTURE>4.0000000</MOISTURE>
+ <DIASTATIC_POWER>0.0000000</DIASTATIC_POWER>
+ <PROTEIN>6.0000000</PROTEIN>
+ <MAX_IN_BATCH>10.0000000</MAX_IN_BATCH>
+ <RECOMMEND_MASH>TRUE</RECOMMEND_MASH>
+ <IBU_GAL_PER_LB>0.0000000</IBU_GAL_PER_LB>
+ <DISPLAY_AMOUNT>4.0 oz</DISPLAY_AMOUNT>
+ <INVENTORY>0.0 oz</INVENTORY>
+ <POTENTIAL>1.0270020</POTENTIAL>
+ <DISPLAY_COLOR>3.0 SRM</DISPLAY_COLOR>
+ <EXTRACT_SUBSTITUTE>Pale Liquid Extract</EXTRACT_SUBSTITUTE>
+</FERMENTABLE>
+</FERMENTABLES>
+
+ <MISCS>
+<MISC>
+ <NAME>Juniper Berries</NAME>
+ <VERSION>1</VERSION>
+ <TYPE>Flavor</TYPE>
+ <USE>Boil</USE>
+ <AMOUNT>0.028350</AMOUNT>
+ <TIME>30.00</TIME>
+ <AMOUNT_IS_WEIGHT>TRUE</AMOUNT_IS_WEIGHT>
+ <USE_FOR>Fruit Beer</USE_FOR>
+ <NOTES>Most people associate Juniper Berries as being the principal flavoring in gin. Juniper has been used In porters, stouts and doppelbocks for centuries as well. Use 1/2 - 1 ounce in the boil. The flavor is very compatible with rye beer, and blends well with the citrus notes of ginger and orange peel, as well as licorice root and coriander. Crush berries with mortar and pestle before using, or place in thick plastic bag and crush with a mallet. The berries are also delicious in sauces and marinades for game dishes. </NOTES>
+ <DISPLAY_AMOUNT>1.00 oz</DISPLAY_AMOUNT>
+ <INVENTORY>0.00 oz</INVENTORY>
+ <DISPLAY_TIME>30.0 mins</DISPLAY_TIME>
+ <BATCH_SIZE>5.000 gal</BATCH_SIZE>
+</MISC>
+<MISC>
+ <NAME>Gale, Sweet</NAME>
+ <VERSION>1</VERSION>
+ <TYPE>Spice</TYPE>
+ <USE>Boil</USE>
+ <AMOUNT>0.006000</AMOUNT>
+ <TIME>1.00</TIME>
+ <AMOUNT_IS_WEIGHT>TRUE</AMOUNT_IS_WEIGHT>
+ <USE_FOR>Holiday Beers</USE_FOR>
+ <NOTES>Very strong, fragrant shrub.  Great spice, though relatively unknown.  Aroma used in soups, stews, and candles.  Well suited for holiday beers.  Use sparingly -- the aroma and flavor are VERY strong.</NOTES>
+ <DISPLAY_AMOUNT>6.00 g</DISPLAY_AMOUNT>
+ <INVENTORY>0.00 g</INVENTORY>
+ <DISPLAY_TIME>1.0 mins</DISPLAY_TIME>
+ <BATCH_SIZE>5.000 gal</BATCH_SIZE>
+</MISC>
+</MISCS>
+
+ <YEASTS>
+<YEAST>
+ <NAME>LONDON ENGLISH-STYLE ALE YEAST</NAME>
+ <VERSION>1</VERSION>
+ <TYPE>Ale</TYPE>
+ <FORM>Dry</FORM>
+ <AMOUNT>0.0000000</AMOUNT>
+ <AMOUNT_IS_WEIGHT>FALSE</AMOUNT_IS_WEIGHT>
+ <LABORATORY>LALBREW</LABORATORY>
+ <PRODUCT_ID></PRODUCT_ID>
+ <MIN_TEMPERATURE>18.3333333</MIN_TEMPERATURE>
+ <MAX_TEMPERATURE>22.2222222</MAX_TEMPERATURE>
+ <FLOCCULATION>Low</FLOCCULATION>
+ <ATTENUATION>72.0000000</ATTENUATION>
+ <NOTES>London is a true English ale strain selected for reliable fermentation performance and
+moderate ester production that lets the flavors and aromas of malt and hops shine through.
+London was selected from the Lallemand Yeast Culture Collection, and is an excellent choice
+not only for brewing Extra Special Bitter but for other authentic heritage UK styles</NOTES>
+ <BEST_FOR>Pale
+Ale, Bitter and Mild. London may also be used in the production of Ciders.</BEST_FOR>
+ <MAX_REUSE>5</MAX_REUSE>
+ <TIMES_CULTURED>0</TIMES_CULTURED>
+ <ADD_TO_SECONDARY>FALSE</ADD_TO_SECONDARY>
+ <DISPLAY_AMOUNT>0.000 ml</DISPLAY_AMOUNT>
+ <DISP_MIN_TEMP>65.00 F</DISP_MIN_TEMP>
+ <DISP_MAX_TEMP>72.00 F</DISP_MAX_TEMP>
+ <INVENTORY>0.0 pkg</INVENTORY>
+ <CULTURE_DATE>12 Nov 2020</CULTURE_DATE>
+</YEAST>
+</YEASTS>
+
+ 
+ <STYLE>
+ <NAME>Specialty Smoked Beer</NAME>
+ <VERSION>1</VERSION>
+ <CATEGORY>Smoked Beer</CATEGORY>
+ <CATEGORY_NUMBER>32</CATEGORY_NUMBER>
+ <STYLE_LETTER>B</STYLE_LETTER>
+ <STYLE_GUIDE>BJCP 2015</STYLE_GUIDE>
+ <TYPE>Mixed</TYPE>
+ <OG_MIN>1.0200000</OG_MIN>
+ <OG_MAX>1.0900000</OG_MAX>
+ <FG_MIN>1.0060000</FG_MIN>
+ <FG_MAX>1.0160000</FG_MAX>
+ <IBU_MIN>5.0000000</IBU_MIN>
+ <IBU_MAX>50.0000000</IBU_MAX>
+ <COLOR_MIN>2.0000000</COLOR_MIN>
+ <COLOR_MAX>50.0000000</COLOR_MAX>
+ <CARB_MIN>2.0000000</CARB_MIN>
+ <CARB_MAX>3.0000000</CARB_MAX>
+ <ABV_MAX>10.0000000</ABV_MAX>
+ <ABV_MIN>2.0000000</ABV_MIN>
+ <NOTES>A Specialty Smoked Beer is either a smoked beer based on something other than a Classic Style, or any type of smoked beer with additional ingredients (fruits, vegetables, spices) or processes employed that transform the beer into something more unique. A smoke-enhanced beer showing good balance between the smoke, the beer character, and the added ingredients, while remaining pleasant to drink. Balance in the use of smoke, hops and malt character is exhibited by the better examples. Entry Instructions: The entrant must specify a base beer style; the base beer does not have to be a Classic Style. The entrant must specify the type of wood or smoke if a varietal smoke character is noticeable. The entrant must specify the additional ingredients or processes that make this a specialty smoked beer. </NOTES>
+ <PROFILE>OG, FG, IBUs, SRM and ABV will vary depending on the underlying base beer. Aroma: The aroma should be a pleasant balance between the expected aroma of the base beer, the smokiness imparted by the use of smoked malts, and any additional ingredients. The intensity and character of the smoke, base beer style, and additional ingredients can vary, with any being more prominent in the balance. Smokiness may vary from low to assertive; however, balance in the overall presentation is the key to well-made examples. The quality and secondary characteristics of the smoke are reflective of the source of the smoke (e.g., alder, oak, beechwood). Sharp, phenolic, harsh, rubbery, or burnt smoke-derived aromatics are inappropriate. Appearance: Variable. The appearance should reflect the base beer style, although the color of the beer is often a bit darker than the plain base style. The use of certain fruits and spices may affect the color and hue of the beer as well. Flavor: As with aroma, there should be a balance between smokiness, the expected flavor characteristics of the base beer style, and the additional ingredients. Smokiness may vary from low to assertive. Smoky flavors may range from woody to somewhat bacon-like depending on the type of malts used. The balance of underlying beer characteristics and smoke can vary, although the resulting blend should be somewhat balanced and enjoyable.  Smoke can add some dryness to the finish. Harsh, bitter, burnt, charred, rubbery, sulfury, medicinal, or phenolic smoky characteristics are generally inappropriate (although some of these characteristics may be present in some base styles; however, the smoked malt shouldn&#8217;t contribute these flavors). Mouthfeel: Varies with the base beer style. Significant astringent, phenolic smoke-derived harshness is inappropriate. Comments: Any style of beer can be smoked; the goal is to reach a pleasant balance between the smoke character and the base beer style. Entries should be judged on how well that style is represented, and how well it is balanced with the smoke character. Entries with a specific type or types of smoke cited will be judged on how well that type of smoke is recognizable and marries with the base style and added ingredients. Judges should evaluate the beers mostly on the overall balance, and how well the smoke character and added ingredients enhances the base beer. </PROFILE>
+ <INGREDIENTS>Varies with base style. Different materials used to smoke malt result in unique flavor and aroma characteristics. Beechwood, or other hardwood (oak, maple, mesquite, alder, pecan, apple, cherry, other fruitwoods) smoked malts may be used. The various woods may remind one of certain smoked products due to their food association (e.g., hickory with ribs, maple with bacon or sausage, and alder with salmon). Evergreen wood should never be used since it adds a medicinal, piney flavor to the malt. Noticeable peat-smoked malt is universally undesirable due to its sharp, piercing phenolics and dirt-like earthiness. The beer ingredients vary with the base style. Other unusual ingredients (fruits, vegetables, spices, honey, etc.) used in noticeable quantities.</INGREDIENTS>
+ <EXAMPLES>None listed</EXAMPLES>
+ <DISPLAY_OG_MIN>1.020 SG</DISPLAY_OG_MIN>
+ <DISPLAY_OG_MAX>1.090 SG</DISPLAY_OG_MAX>
+ <DISPLAY_FG_MIN>1.006 SG</DISPLAY_FG_MIN>
+ <DISPLAY_FG_MAX>1.016 SG</DISPLAY_FG_MAX>
+ <DISPLAY_COLOR_MIN>2.0 SRM</DISPLAY_COLOR_MIN>
+ <DISPLAY_COLOR_MAX>50.0 SRM</DISPLAY_COLOR_MAX>
+ <OG_RANGE>1.020-1.090 SG</OG_RANGE>
+ <FG_RANGE>1.006-1.016 SG</FG_RANGE>
+ <IBU_RANGE>5.0-50.0 IBUs</IBU_RANGE>
+ <CARB_RANGE>2.00-3.00 Vols</CARB_RANGE>
+ <COLOR_RANGE>2.0-50.0 SRM</COLOR_RANGE>
+ <ABV_RANGE>2.00-10.00 %</ABV_RANGE>
+</STYLE>
+
+ <EQUIPMENT>
+ <NAME>Stainless Kegs (10 Gal/37.8 L) - All Grain</NAME>
+ <VERSION>1</VERSION>
+ <BOIL_SIZE>23.5800968</BOIL_SIZE>
+ <BATCH_SIZE>19.8735264</BATCH_SIZE>
+ <TUN_VOLUME>56.7815040</TUN_VOLUME>
+ <TUN_WEIGHT>9.0718400</TUN_WEIGHT>
+ <TUN_SPECIFIC_HEAT>0.1500000</TUN_SPECIFIC_HEAT>
+ <TOP_UP_WATER>0.0000000</TOP_UP_WATER>
+ <TRUB_CHILLER_LOSS>0.9463584</TRUB_CHILLER_LOSS>
+ <EVAP_RATE>16.0535117</EVAP_RATE>
+ <BOIL_TIME>30.0000000</BOIL_TIME>
+ <CALC_BOIL_VOLUME>TRUE</CALC_BOIL_VOLUME>
+ <LAUTER_DEADSPACE>0.9463584</LAUTER_DEADSPACE>
+ <TOP_UP_KETTLE>0.0000000</TOP_UP_KETTLE>
+ <HOP_UTILIZATION>100.0000000</HOP_UTILIZATION>
+ <COOLING_LOSS_PCT>4.0000000</COOLING_LOSS_PCT>
+ <NOTES>Popular 10 gallon batch setup for all grain brewing.  Uses two large stainless 15 gal/58 l kegs for the boil pot and mash tun with the tops cut off the keg.  A third keg is often used as a pot to heat mash tun water.</NOTES>
+ <DISPLAY_BOIL_SIZE>6.229 gal</DISPLAY_BOIL_SIZE>
+ <DISPLAY_BATCH_SIZE>5.250 gal</DISPLAY_BATCH_SIZE>
+ <DISPLAY_TUN_VOLUME>15.000 gal</DISPLAY_TUN_VOLUME>
+ <DISPLAY_TUN_WEIGHT>20 lbs</DISPLAY_TUN_WEIGHT>
+ <DISPLAY_TOP_UP_WATER>0.000 gal</DISPLAY_TOP_UP_WATER>
+ <DISPLAY_TRUB_CHILLER_LOSS>0.250 gal</DISPLAY_TRUB_CHILLER_LOSS>
+ <DISPLAY_LAUTER_DEADSPACE>0.250 gal</DISPLAY_LAUTER_DEADSPACE>
+ <DISPLAY_TOP_UP_KETTLE>0.000 gal</DISPLAY_TOP_UP_KETTLE>
+</EQUIPMENT>
+
+ <MASH>
+ <NAME>Robobrew Mash and Sparge Full Body</NAME>
+ <VERSION>1</VERSION>
+ <GRAIN_TEMP>22.2222222</GRAIN_TEMP>
+ <TUN_TEMP>22.2222222</TUN_TEMP>
+ <SPARGE_TEMP>75.5555556</SPARGE_TEMP>
+ <PH>5.4000000</PH>
+ <TUN_WEIGHT>320.0000000</TUN_WEIGHT>
+ <TUN_SPECIFIC_HEAT>0.1500000</TUN_SPECIFIC_HEAT>
+ <EQUIP_ADJUST>FALSE</EQUIP_ADJUST>
+ <NOTES>Simple single infusion mash for use with most modern well modified grains (about 95% of the time).</NOTES>
+ <DISPLAY_GRAIN_TEMP>72.00 F</DISPLAY_GRAIN_TEMP>
+ <DISPLAY_TUN_TEMP>72.00 F</DISPLAY_TUN_TEMP>
+ <DISPLAY_SPARGE_TEMP>168.00 F</DISPLAY_SPARGE_TEMP>
+ <DISPLAY_TUN_WEIGHT>20 lbs</DISPLAY_TUN_WEIGHT>
+<MASH_STEPS>
+<MASH_STEP>
+ <NAME>Mash In</NAME>
+ <VERSION>1</VERSION>
+ <TYPE>Infusion</TYPE>
+ <INFUSE_AMOUNT>16.4902951</INFUSE_AMOUNT>
+ <STEP_TIME>60.0000000</STEP_TIME>
+ <STEP_TEMP>67.7777778</STEP_TEMP>
+ <RAMP_TIME>2.0000000</RAMP_TIME>
+ <END_TEMP>67.7777778</END_TEMP>
+ <DESCRIPTION>Add 4.606 gal of water at 162.31 F</DESCRIPTION>
+ <WATER_GRAIN_RATIO>1.700 qt/lb</WATER_GRAIN_RATIO>
+ <DECOCTION_AMT>0.000 gal</DECOCTION_AMT>
+ <INFUSE_TEMP>162.31 F</INFUSE_TEMP>
+ <DISPLAY_STEP_TEMP>154.00 F</DISPLAY_STEP_TEMP>
+ <DISPLAY_INFUSE_AMT>4.606 gal</DISPLAY_INFUSE_AMT>
+</MASH_STEP>
+<MASH_STEP>
+ <NAME>Sparge</NAME>
+ <VERSION>1</VERSION>
+ <TYPE>Temperature</TYPE>
+ <INFUSE_AMOUNT>0.0000000</INFUSE_AMOUNT>
+ <STEP_TIME>10.0000000</STEP_TIME>
+ <STEP_TEMP>75.5555556</STEP_TEMP>
+ <RAMP_TIME>10.0000000</RAMP_TIME>
+ <END_TEMP>75.5555556</END_TEMP>
+ <DESCRIPTION>Heat to 168.00 F over 10 min</DESCRIPTION>
+ <WATER_GRAIN_RATIO>1.798 qt/lb</WATER_GRAIN_RATIO>
+ <DECOCTION_AMT>0.000 gal</DECOCTION_AMT>
+ <INFUSE_TEMP>168.00 F</INFUSE_TEMP>
+ <DISPLAY_STEP_TEMP>168.00 F</DISPLAY_STEP_TEMP>
+ <DISPLAY_INFUSE_AMT>0.000 gal</DISPLAY_INFUSE_AMT>
+</MASH_STEP>
+</MASH_STEPS>
+
+</MASH>
+
+ <NOTES>Smoke Wheat Malt for 30 Minutes with Juniper wood 
+Smoke 2lbs of Pale Malt for 30 Minutes with Birch wood
+
+( May smoke grains longer for more intense smoke charector )
+
+Make sure to crush Juniper Berries prior to adding to boil
+
+Add small bouquet of boiled Juniper Branches (Approx 6&#34; long) to bottom of mash/lauter tun prior to mashing.
+</NOTES>
+ <TASTE_NOTES></TASTE_NOTES>
+ <TASTE_RATING>30.0000000</TASTE_RATING>
+ <OG>1.0480000</OG>
+ <FG>1.0190000</FG>
+ <CARBONATION>2.0000000</CARBONATION>
+ <FERMENTATION_STAGES>1</FERMENTATION_STAGES>
+ <PRIMARY_AGE>14.0000000</PRIMARY_AGE>
+ <PRIMARY_TEMP>20.0000000</PRIMARY_TEMP>
+ <SECONDARY_AGE>10.0000000</SECONDARY_AGE>
+ <SECONDARY_TEMP>18.3333333</SECONDARY_TEMP>
+ <TERTIARY_AGE>7.0000000</TERTIARY_AGE>
+ <AGE>30.0000000</AGE>
+ <AGE_TEMP>18.3333333</AGE_TEMP>
+ <CARBONATION_USED>Keg with 9.02 PSI</CARBONATION_USED>
+ <FORCED_CARBONATION>FALSE</FORCED_CARBONATION>
+ <PRIMING_SUGAR_NAME>Forced Carbonation</PRIMING_SUGAR_NAME>
+ <PRIMING_SUGAR_EQUIV>1.0000000</PRIMING_SUGAR_EQUIV>
+ <KEG_PRIMING_FACTOR>0.5000000</KEG_PRIMING_FACTOR>
+ <CARBONATION_TEMP>7.2222222</CARBONATION_TEMP>
+ <DISPLAY_CARB_TEMP>45.00 F</DISPLAY_CARB_TEMP>
+ <DATE>13 Dec 2020</DATE>
+ <EST_OG>1.050 SG</EST_OG>
+ <EST_FG>1.014 SG</EST_FG>
+ <EST_COLOR>3.8 SRM</EST_COLOR>
+ <IBU>12.4 IBUs</IBU>
+ <IBU_METHOD>Rager</IBU_METHOD>
+ <EST_ABV>4.7 %</EST_ABV>
+ <ABV>3.8 %</ABV>
+ <ACTUAL_EFFICIENCY>64.2 %</ACTUAL_EFFICIENCY>
+ <CALORIES>162.7 kcal/12oz</CALORIES>
+ <DISPLAY_BATCH_SIZE>5.250 gal</DISPLAY_BATCH_SIZE>
+ <DISPLAY_BOIL_SIZE>6.229 gal</DISPLAY_BOIL_SIZE>
+ <DISPLAY_OG>1.048 SG</DISPLAY_OG>
+ <DISPLAY_FG>1.019 SG</DISPLAY_FG>
+ <DISPLAY_PRIMARY_TEMP>68.00 F</DISPLAY_PRIMARY_TEMP>
+ <DISPLAY_SECONDARY_TEMP>65.00 F</DISPLAY_SECONDARY_TEMP>
+ <DISPLAY_TERTIARY_TEMP>65.00 F</DISPLAY_TERTIARY_TEMP>
+ <DISPLAY_AGE_TEMP>65.00 F</DISPLAY_AGE_TEMP>
+</RECIPE>
+</RECIPES>
