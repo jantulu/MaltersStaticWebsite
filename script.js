@@ -17,7 +17,8 @@ navigation?.querySelectorAll("a").forEach((link) => {
   });
 });
 
-const yearLabel = document.querySelector("#year");\nif (yearLabel) yearLabel.textContent = String(new Date().getFullYear());
+const yearLabel = document.querySelector("#year");
+if (yearLabel) yearLabel.textContent = String(new Date().getFullYear());
 
 if (CALENDAR_EMBED_URL) {
   const container = document.querySelector("#calendar-container");
