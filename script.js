@@ -34,3 +34,19 @@ if (CALENDAR_EMBED_URL) {
 } else {
   document.querySelector("#calendar-link").hidden = true;
 }
+
+
+// Filter the local recipe archive without a server or external dependency.
+const recipeSearch = document.querySelector("[data-recipe-search]");
+recipeSearch?.addEventListener("input", () => {
+  const query = recipeSearch.value.trim().toLowerCase();
+  const entries = [...document.querySelectorAll(".recipe-entry")];
+  let visible = 0;
+  entries.forEach((entry) => {
+    const matches = entry.dataset.search.includes(query);
+    entry.hidden = !matches;
+    if (matches) visible += 1;
+  });
+  const empty = document.querySelector(".empty-results");
+  if (empty) empty.hidden = visible > 0;
+});
