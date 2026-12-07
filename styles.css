@@ -291,3 +291,8 @@ h1{font-size:clamp(50px,5.6vw,70px);margin-bottom:13px}
  .event-heading{grid-template-columns:1fr}
  .event-heading>#calendar-link{justify-self:start;margin:5px 0 0}
 }
+
+
+/* Give the calendar action its own row so it never competes with the heading. */
+.event-heading{grid-template-columns:minmax(0,1fr);justify-items:start;row-gap:0}
+.event-heading>#calendar-link{grid-column:1;justify-self:start;margin:10px 0 0}
