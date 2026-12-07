@@ -1,0 +1,7 @@
+:8080 {
+	root * /srv
+	encode zstd gzip
+	file_server {
+		hide .git README.md AGENTS.md Caddyfile docker-compose.yml compose.yml .env .env.example
+	}
+}
