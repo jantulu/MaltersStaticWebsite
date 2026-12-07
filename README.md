@@ -1,27 +1,35 @@
 # Manty Malters
 
-A simple, responsive website for the Manty Malters homebrew club, built as static HTML, CSS, and JavaScript so it can be hosted directly from a GitHub repository.
+A responsive static website for the Manty Malters homebrew club. It uses plain HTML, CSS, and JavaScript and has no build step or server runtime. The same site files can be hosted on GitHub Pages or served from an unprivileged web container behind Traefik.
 
-## Local preview
+## Preview
 
-Open `index.html` in a browser. No package installation or build step is required.
+Open `index.html` in a browser, or serve the repository root with any static HTTP server. No package installation is required.
 
-## Editing
+## Pages and content
 
-- Update page copy and navigation in `index.html`.
-- Update layout and colors in `styles.css`.
-- Update small interactive behaviors in `script.js`.
-- Add the public calendar embed URL after the club creates or selects a public Google Calendar. Do not put private calendars or credentials in this site.
+- `index.html`: club overview and main paths into the site.
+- `events.html`: links to the public club calendar and meeting guidance.
+- `news.html`: dated index of 26 historical WordPress posts; full articles remain on the source site for now.
+- `recipes.html`: searchable local index of 13 BeerXML downloads, with links to legacy member and competition recipes.
+- `club-info.html`: dues, published club contacts/resources, pamphlet, and Wisconsin homebrewing links.
+- `about.html`: public club introduction.
+- `photos.html`: link to the original gallery while local photo migration continues.
 
-## Migration checklist
+The repository keeps imported BeerXML files under `recipes/beerxml/`. Continue moving article bodies, legacy recipe files, and gallery images into GitHub, preserving recipe attribution and image captions/credits. Do not use remote WordPress image URLs as permanent image sources. Do not publish member-only details or private contact/calendar information.
 
-This repository starts as a clean foundation. The existing WordPress archive still needs to be inventoried and imported before launch:
+## Editing through GitHub
 
-- Copy every recipe, preserving ingredients, method, author attribution, and links where available.
-- Download and add every photo to the repository, preserving captions and credits where available.
-- Inventory current club information, events, officers, and public contact links; confirm what is still current.
-- Create or select a club-owned Google Calendar, add current events, and configure its public embed.
-- Check old URLs and add redirects where the domain host supports them.
-- Review the migrated recipe and photo counts against the WordPress source before switching the domain.
+Contributors can edit files in GitHub or submit a branch/pull request for review. They only need repository permissions; they do not need shell or root access to the Linux host. Keep content in the repository and use relative paths for local assets so the site works at both a domain root and a GitHub Pages project path.
 
-Do not treat the sample copy in this starter page as a verified current schedule. Confirm meeting time and venue with club officers before launch.
+## Hosting behind Traefik
+
+No Traefik-specific code is needed in the site. A deployment can serve these static files from a small web-server container attached to Traefik’s network. For GitHub-based updates, configure the host or deployment automation to fetch approved changes from the repository using a read-only deploy credential and run the web container as an unprivileged user. Keep Docker/Traefik configuration and deployment secrets outside the public website repository. The exact compose labels, domain, TLS resolver, and update mechanism depend on the host setup and are intentionally not hard-coded here.
+
+## Calendar
+
+The current public calendar and subscribe links are on `events.html`. The homepage calendar embed remains configurable in `script.js` through `CALENDAR_EMBED_URL`. Only use a public club calendar URL; never commit credentials or a private calendar identifier.
+
+## Migration notes
+
+The new site currently indexes the 26 source posts and includes 13 local recipe downloads. The original WordPress archive is still the source for full post bodies, several recipe collections, and all historical gallery images. Reconcile content and media against WordPress before switching the primary domain.
