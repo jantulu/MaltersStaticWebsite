@@ -200,3 +200,83 @@ h1 em{color:#967a43}
  .footer-links{grid-column:1/-1;flex-wrap:wrap;gap:12px}
  .site-footer>span{margin:0}
 }
+
+
+/* Compact the page rhythm so content stays close to its headings. */
+.site-header{height:72px}
+.brand-logo-window{width:96px}
+.hero{min-height:405px;padding-top:36px;padding-bottom:48px;gap:5%}
+.hero-copy{align-self:center}
+h1{font-size:clamp(50px,5.6vw,70px);margin-bottom:13px}
+.hero-intro{margin-bottom:15px;line-height:1.6}
+.hero-welcome{margin-top:15px;padding-top:10px}
+.meeting-card{min-height:300px;padding:22px 26px 18px}
+.meeting-card h2{font-size:36px;margin:13px 0 8px}
+.meeting-card p{margin-bottom:12px;line-height:1.55}
+.meeting-facts{padding:9px 0}
+.card-link{margin-top:11px}
+.hero-bottom{bottom:14px;padding-top:8px}
+.quick-strip{padding-top:13px;padding-bottom:13px}
+.section{padding-top:52px;padding-bottom:52px}
+.about-grid{gap:6%}
+.values{margin-top:27px;padding-top:15px}
+.values h3{margin-top:9px}
+.values p{margin-bottom:0}
+.events-section{padding-top:46px;padding-bottom:48px}
+.event-heading{margin-bottom:15px}
+.event-heading h2{font-size:45px}
+.calendar-placeholder,.calendar-frame{min-height:155px}
+.calendar-placeholder{padding:20px 23px;gap:17px}
+.calendar-icon{width:40px;height:40px}
+.calendar-placeholder h3{font-size:19px}
+.news-section{padding-top:45px;padding-bottom:40px}
+.split-heading{margin-bottom:18px}
+.archive-row{padding-top:13px;padding-bottom:13px}
+.recipes-section{padding-top:45px;padding-bottom:48px}
+.recipe-cards{gap:10px}
+.recipe-card{min-height:170px;padding:16px 17px}
+.recipe-symbol{margin-top:10px;font-size:23px}
+.recipe-card h3{font-size:18px}
+.recipe-card p{margin-bottom:9px}
+.resources-section .section{padding-top:46px;padding-bottom:48px}
+.resource-heading{margin-bottom:18px}
+.resource-card{min-height:155px;padding:15px 17px}
+.resource-card h3{margin-top:8px;font-size:17px}
+.resource-card p{margin-bottom:10px}
+.gallery-section{padding-top:46px;padding-bottom:48px}
+.gallery-heading{margin-bottom:14px}
+.gallery-archive{padding:16px 20px}
+.join-section{padding-top:48px;padding-bottom:50px}
+.join-section h2{margin-bottom:13px}
+.join-section>p{margin-bottom:16px}
+.site-footer{padding-top:12px;padding-bottom:12px}
+@media(max-width:640px){
+ .site-header{height:66px}
+ .brand-logo-window{width:82px}
+ .primary-nav{top:66px}
+ .hero{padding-top:31px;padding-bottom:58px;gap:18px}
+ .hero:before{inset:52% 0 0}
+ .hero h1{font-size:55px;margin-bottom:11px}
+ .hero-intro{font-size:13px;margin-bottom:13px}
+ .hero-welcome{font-size:10px;margin-top:12px}
+ .meeting-card{padding:18px 20px;min-height:0}
+ .meeting-card h2{font-size:32px;margin:9px 0 6px}
+ .meeting-card p{margin-bottom:9px}
+ .meeting-facts{padding:8px 0}
+ .quick-strip{padding-top:14px;padding-bottom:14px}
+ .section{padding-top:42px;padding-bottom:42px}
+ .about-grid{gap:12px}
+ .values{margin-top:20px;gap:6px}
+ .values article{padding-bottom:7px}
+ .values h3{margin:4px 0}
+ .events-section,.gallery-section{padding-top:41px;padding-bottom:42px}
+ .event-heading h2{font-size:39px}
+ .calendar-placeholder{min-height:0;padding:17px}
+ .calendar-placeholder h3{font-size:18px}
+ .news-section,.recipes-section{padding-top:40px;padding-bottom:41px}
+ .recipe-card{min-height:145px}
+ .resources-section .section{padding-top:41px;padding-bottom:42px}
+ .resource-card{min-height:0;padding:14px 16px}
+ .gallery-archive{padding:14px;gap:9px}
+ .join-section{padding-top:42px;padding-bottom:43px}
+}
