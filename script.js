@@ -148,8 +148,11 @@ async function openRecipe(button) {
 
     const mash = recipe.getElementsByTagName("MASH_STEPS")[0];
     const steps = mash ? [...mash.getElementsByTagName("MASH_STEP")].map((step, i) => {
-      const temp = xmlDisplay(step, "DISPLAY_STEP_TEMP", "STEP_TEMP");
-      const time = xmlDisplay(step, "DISPLAY_STEP_TIME", "STEP_TIME");
+      const displayTemp = xmlText(step, "DISPLAY_STEP_TEMP");
+      const rawTemp = xmlText(step, "STEP_TEMP");
+      const temp = displayTemp || (rawTemp ? `${Number(rawTemp).toFixed(1)} °C` : "");
+      const rawTime = xmlText(step, "DISPLAY_STEP_TIME") || xmlText(step, "STEP_TIME");
+      const time = rawTime && Number.isFinite(Number.parseFloat(rawTime)) ? `${Math.round(Number.parseFloat(rawTime))} min` : rawTime;
       return [xmlText(step, "NAME") || `Step ${i + 1}`, temp, time].filter(Boolean).join(" · ");
     }) : [];
     addRecipeSection("Mash schedule", steps);
