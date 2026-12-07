@@ -32,7 +32,7 @@ if (CALENDAR_EMBED_URL) {
   calendarLink.href = CALENDAR_EMBED_URL;
   calendarLink.classList.remove("is-hidden");
 } else {
-  document.querySelector("#calendar-link").hidden = true;
+  document.querySelector("#calendar-link")?.setAttribute("hidden", "");
 }
 
 
