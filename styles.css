@@ -280,3 +280,14 @@ h1{font-size:clamp(50px,5.6vw,70px);margin-bottom:13px}
  .gallery-archive{padding:14px;gap:9px}
  .join-section{padding-top:42px;padding-bottom:43px}
 }
+
+
+/* Keep the calendar title and action in separate, predictable grid tracks. */
+.event-heading{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;column-gap:24px;row-gap:10px}
+.event-heading>div{min-width:0}
+.event-heading>h2{overflow-wrap:anywhere}
+.event-heading>#calendar-link{justify-self:end;white-space:nowrap;margin:0 0 5px}
+@media(max-width:760px){
+ .event-heading{grid-template-columns:1fr}
+ .event-heading>#calendar-link{justify-self:start;margin:5px 0 0}
+}
