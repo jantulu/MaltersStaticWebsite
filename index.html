@@ -18,7 +18,7 @@
     <a class="brand" href="#" aria-label="Manty Malters home"><span class="brand-logo-window"><img class="brand-logo" src="assets/club-logo.png" alt="Manty Malters Homebrew Club — Learn. Brew. Share."></span></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
     <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
-      <a href="events.html">Meetings</a><a href="news.html">News</a><a href="recipes.html">Recipes</a><a href="club-info.html">Resources</a><a href="about.html">About</a>
+      <a href="events.html">Events</a><a href="#membership">Membership</a><a href="club-info.html">Club info</a><a href="recipes.html">Recipes</a>
       <a class="nav-join" href="https://paypal.me/MantyMalters" target="_blank" rel="noreferrer">Pay dues <span aria-hidden="true">↗</span></a>
     </nav>
   </header>
@@ -43,12 +43,12 @@
       <div class="hero-bottom"><span>Established homebrewing community · Manitowoc, WI</span><span>Learn. Brew. Share.</span></div>
     </section>
 
-    <section class="quick-strip" aria-label="Club at a glance">
-      <div><span class="strip-icon" aria-hidden="true">⌖</span><p><small>Based in</small><b>Manitowoc, Wisconsin</b></p></div>
-      <div><span class="strip-icon" aria-hidden="true">◷</span><p><small>Gathering</small><b>Check the calendar for details</b></p></div>
-      <div><span class="strip-icon" aria-hidden="true">✳</span><p><small>Who can join?</small><b>Beginners and longtime brewers</b></p></div>
-      <a class="strip-link" href="https://paypal.me/MantyMalters" target="_blank" rel="noreferrer">Membership dues · $30/year <span aria-hidden="true">↗</span></a>
-    </section>
+    <nav class="quick-strip" aria-label="Explore the club">
+      <a class="quick-link" href="events.html"><span class="strip-icon" aria-hidden="true">◷</span><span><small>See what’s next</small><b>Events</b></span></a>
+      <a class="quick-link" href="#membership"><span class="strip-icon" aria-hidden="true">✳</span><span><small>Become a member</small><b>Membership</b></span></a>
+      <a class="quick-link" href="club-info.html"><span class="strip-icon" aria-hidden="true">⌖</span><span><small>Get to know us</small><b>Club information</b></span></a>
+      <a class="quick-link" href="recipes.html"><span class="strip-icon" aria-hidden="true">◒</span><span><small>From our brew books</small><b>Recipes</b></span></a>
+    </nav>
 
     <section class="section about-section" id="about">
       <div class="section-kicker">01 / About the Malters</div>
@@ -64,16 +64,16 @@
       <div class="calendar-frame" id="calendar-container"><div class="calendar-placeholder"><span class="calendar-icon" aria-hidden="true">▦</span><div><h3>See what’s coming up</h3><p>The club calendar will be the home for meetings, brew days, competitions, and outings.</p><p class="setup-note">The public Google Calendar embed still needs to be connected.</p></div><a class="button button-dark" href="club-info.html">Ask about visiting <span>↗</span></a></div></div>
     </section>
 
-    <section class="section news-section" id="news">
-      <div class="section-kicker">03 / From the club archive</div>
-      <div class="split-heading"><h2>Posts &amp; <em>news.</em></h2><div><p>Club updates, member stories, brewing projects, and notes from past events belong in the Malters archive.</p><a class="under-link" href="news.html">Browse historical posts <span>↗</span></a></div></div>
-      <div class="archive-row"><span class="archive-date">THE ARCHIVE</span><div><h3>Past posts and club stories</h3><p>The dated club news archive is being rebuilt here with locally stored articles and images.</p></div><a href="news.html" aria-label="Browse historical posts">↗</a></div>
-    </section>
-
-    <section class="section recipes-section" id="recipes">
-      <div class="section-kicker">04 / From our brew books</div>
-      <div class="split-heading"><h2>Recipes worth<br><em>passing around.</em></h2><div><p>Member recipes, competition entries, and experiments are part of the club’s shared brewing history.</p><a class="under-link" href="recipes.html">Open recipe archive <span>↗</span></a></div></div>
-      <div class="recipe-cards"><article class="recipe-card"><div class="recipe-number">MEMBER RECIPES</div><span class="recipe-symbol" aria-hidden="true">✳</span><h3>Club collection</h3><p>Explore recipes shared by Manty Malters members.</p><a href="recipes.html">Browse recipes <span>↗</span></a></article><article class="recipe-card recipe-card-featured"><div class="recipe-number">CLUB FAVORITE</div><span class="recipe-symbol" aria-hidden="true">◒</span><h3>Cream Ale</h3><p>Past Cream Ale competition entries and variations.</p><a href="recipes.html">See Cream Ale recipes <span>↗</span></a></article><article class="recipe-card"><div class="recipe-number">PAST COMPETITIONS</div><span class="recipe-symbol" aria-hidden="true">✺</span><h3>Iron Brewer</h3><p>Competition recipes and inspiration from years past.</p><a href="recipes.html">Explore the archive <span>↗</span></a></article></div>
+    <section class="membership-section" id="membership">
+      <div class="membership-copy">
+        <p class="section-kicker">Membership</p>
+        <h2>Join the <em>Malters.</em></h2>
+        <p>Annual dues are $30 and help pay for club brewing events, trips, and parties.</p>
+      </div>
+      <div class="membership-actions">
+        <a class="button button-dark" href="https://paypal.me/MantyMalters" target="_blank" rel="noreferrer">Pay annual dues · $30 <span aria-hidden="true">↗</span></a>
+        <a class="under-link" href="club-info.html#membership-details">Membership details <span>↗</span></a>
+      </div>
     </section>
 
     <section class="resources-section" id="resources">
@@ -86,6 +86,27 @@
           <a class="resource-card dues-card" href="https://paypal.me/MantyMalters" target="_blank" rel="noreferrer"><span>03</span><h3>Pay club dues</h3><p>Annual membership dues are $30.</p><b>Pay securely with PayPal ↗</b></a>
         </div>
       </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-kicker">01 / About the Malters</div>
+      <div class="about-grid">
+        <div><h2>Good brewing.<br><em>Good company.</em></h2></div>
+        <div class="about-copy"><p class="lead">We’re a Manitowoc homebrew club built around learning from one another and sharing what we make.</p><p>Members explore beer, cider, wine, and fermentation through club meetings, friendly competitions, brewery visits, festivals, and brew days. Whether you’re brewing already or just curious, there’s a place for you.</p><a class="under-link" href="about.html">More about the club <span>↗</span></a></div>
+      </div>
+      <div class="values"><article><h3>Learn.</h3><p>Swap know-how, ask questions, and try a new technique.</p></article><article><h3>Brew.</h3><p>Make something of your own and keep experimenting.</p></article><article><h3>Share.</h3><p>Bring your experience, your questions, and a little curiosity.</p></article></div>
+    </section>
+
+    <section class="section recipes-section" id="recipes">
+      <div class="section-kicker">04 / From our brew books</div>
+      <div class="split-heading"><h2>Recipes worth<br><em>passing around.</em></h2><div><p>Member recipes, competition entries, and experiments are part of the club’s shared brewing history.</p><a class="under-link" href="recipes.html">Open recipe archive <span>↗</span></a></div></div>
+      <div class="recipe-cards"><article class="recipe-card"><div class="recipe-number">MEMBER RECIPES</div><span class="recipe-symbol" aria-hidden="true">✳</span><h3>Club collection</h3><p>Explore recipes shared by Manty Malters members.</p><a href="recipes.html">Browse recipes <span>↗</span></a></article><article class="recipe-card recipe-card-featured"><div class="recipe-number">CLUB FAVORITE</div><span class="recipe-symbol" aria-hidden="true">◒</span><h3>Cream Ale</h3><p>Past Cream Ale competition entries and variations.</p><a href="recipes.html">See Cream Ale recipes <span>↗</span></a></article><article class="recipe-card"><div class="recipe-number">PAST COMPETITIONS</div><span class="recipe-symbol" aria-hidden="true">✺</span><h3>Iron Brewer</h3><p>Competition recipes and inspiration from years past.</p><a href="recipes.html">Explore the archive <span>↗</span></a></article></div>
+    </section>
+
+    <section class="section news-section" id="news">
+      <div class="section-kicker">03 / From the club archive</div>
+      <div class="split-heading"><h2>Posts &amp; <em>news.</em></h2><div><p>Club updates, member stories, brewing projects, and notes from past events belong in the Malters archive.</p><a class="under-link" href="news.html">Browse historical posts <span>↗</span></a></div></div>
+      <div class="archive-row"><span class="archive-date">THE ARCHIVE</span><div><h3>Past posts and club stories</h3><p>The dated club news archive is being rebuilt here with locally stored articles and images.</p></div><a href="news.html" aria-label="Browse historical posts">↗</a></div>
     </section>
 
     <section class="gallery-section" id="gallery">
