@@ -29,7 +29,7 @@ def sections(body):
         if match:
             if current is not None:
                 value = "\n".join(lines).strip()
-                found[current] = "" if value == "_No response_" else value
+        found[current] = "" if value == "_No response_" else value
             current, lines = match.group(1).strip(), []
         elif current is not None:
             lines.append(line)
