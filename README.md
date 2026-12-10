@@ -25,6 +25,14 @@ Caddy's file server hides Git metadata and repository setup files. Do not place 
 
 ## Content status
 
-The site has 13 local BeerXML recipes and 26 historical news posts with full article text wired from the news index. Historical article images remain embedded from their original public image hosts. The complete photo archive, member recipe book, and current officer information still need to be imported before the old hosting is retired. The membership page summarizes benefits from the original club pamphlet and links to its current PDF while that file awaits local migration. Until then, these are clearly marked as migration work and the pages do not depend on links to the old site.
+The site has 13 local BeerXML recipes and 26 historical news posts with full article text wired from the news index. The photo archive and current officer information have been imported. Historical article images remain embedded from their original public image hosts. The separate legacy member recipe book and a local copy of the membership pamphlet are still migration work.
 
 Only publish information intended for the public. Preserve recipe attribution and photo credits when migrating content. Do not invent current meeting details, officers, venues, or calendar identifiers.
+
+## Submit a news update
+
+1. Open a **News update** issue from the repository's Issues page and fill in the form. Use plain text for the story; separate paragraphs with blank lines.
+2. A club maintainer reviews the issue. When it is ready, a repository owner, member, or collaborator comments exactly `/publish`.
+3. GitHub Actions creates a **draft pull request** that adds the item to `news.html` and `news-archive.html`, then posts its link on the issue. Review and merge the pull request to publish. The issue closes when its linked pull request is merged.
+
+The form supports an optional related HTTPS link and an optional photo attachment. For a photo, attach it to the GitHub issue and paste the resulting GitHub attachment URL into the form; add descriptive alt text and preserve photo credit. The workflow stores accepted photos in `assets/news/`. Only publish content intended for the public.

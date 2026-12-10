@@ -1,0 +1,54 @@
+name: Prepare news update PR
+
+on:
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: write
+  issues: write
+  pull-requests: write
+
+jobs:
+  prepare-news-update:
+    if: >-
+      github.event.issue.pull_request == null &&
+      github.event.issue.state == 'open' &&
+      startsWith(github.event.issue.title, 'News update: ') &&
+      github.event.comment.body == '/publish' &&
+      contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.comment.author_association)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Create news page entries from issue
+        env:
+          GITHUB_EVENT_PATH: ${{ github.event_path }}
+        run: python3 scripts/news_issue_to_pr.py
+      - name: Open draft pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          REPOSITORY: ${{ github.repository }}
+        run: |
+          branch="news/issue-${ISSUE_NUMBER}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git add news.html news-archive.html assets/news
+          git commit -m "Add news update from issue #${ISSUE_NUMBER}"
+          git push --force-with-lease origin "$branch"
+          title="${ISSUE_TITLE#News update: }"
+          gh pr create --draft --base "${{ github.event.repository.default_branch }}" --head "$branch" --title "News: $title" --body "Prepared from #${ISSUE_NUMBER}. Please review the generated page content and any photo before merging. Closes #${ISSUE_NUMBER}."
+      - name: Add pull request link to issue
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          REPOSITORY: ${{ github.repository }}
+          BRANCH: news/issue-${{ github.event.issue.number }}
+        run: |
+          pr_url=$(gh pr list --repo "$REPOSITORY" --head "$BRANCH" --state open --json url --jq '.[0].url')
+          gh issue comment "$ISSUE_NUMBER" --repo "$REPOSITORY" --body "Draft news pull request: $pr_url"

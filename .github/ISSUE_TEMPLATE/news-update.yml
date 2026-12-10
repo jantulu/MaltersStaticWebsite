@@ -1,0 +1,89 @@
+name: News update
+description: Submit a public club update for review and publication.
+title: "News update: "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Submit a news item for the Manty Malters website. A maintainer will review it before a draft pull request is opened.
+  - type: input
+    id: headline
+    attributes:
+      label: Headline
+      description: A short title for the update.
+      placeholder: Club news
+    validations:
+      required: true
+  - type: input
+    id: publish_date
+    attributes:
+      label: Publish date
+      description: Use YYYY-MM-DD.
+      placeholder: "2026-12-10"
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: One or two sentences for the news listing.
+    validations:
+      required: true
+  - type: textarea
+    id: story
+    attributes:
+      label: Story
+      description: Plain text, no HTML. Separate paragraphs with a blank line.
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: related_url
+    attributes:
+      label: Related link URL
+      description: Optional. Must be an HTTPS URL.
+    validations:
+      required: false
+  - type: input
+    id: related_text
+    attributes:
+      label: Related link text
+      description: Optional label for the link.
+    validations:
+      required: false
+  - type: input
+    id: photo_url
+    attributes:
+      label: Photo attachment URL
+      description: Optional. Attach the image to this GitHub issue, then paste its URL here.
+    validations:
+      required: false
+  - type: input
+    id: photo_alt
+    attributes:
+      label: Photo alt text
+      description: Required when including a photo. Describe the meaningful content of the image.
+    validations:
+      required: false
+  - type: input
+    id: photo_caption
+    attributes:
+      label: Photo caption
+      description: Optional caption.
+    validations:
+      required: false
+  - type: input
+    id: photo_credit
+    attributes:
+      label: Photo credit
+      description: Optional photographer or source credit.
+    validations:
+      required: false
+  - type: checkboxes
+    id: public_content
+    attributes:
+      label: Publication
+      options:
+        - label: I confirm this content and any photo are intended for public posting, and I have permission to share them.
+          required: true
