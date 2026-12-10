@@ -1,5 +1,5 @@
 // Replace this with the public embed URL copied from Google Calendar settings.
-const CALENDAR_EMBED_URL = "https://calendar.google.com/calendar/embed?src=president%40mantymalters.org&ctz=America%2FChicago";
+const CALENDAR_EMBED_URL = "https://calendar.google.com/calendar/embed?src=president%40mantymalters.org&ctz=America%2FChicago&mode=AGENDA&showTitle=0&showNav=0&showDate=0&showPrint=0&showTabs=0&showCalendars=0&showTz=0";
 
 const menuButton = document.querySelector(".menu-toggle");
 const navigation = document.querySelector("#primary-nav");
