@@ -25,7 +25,7 @@ Caddy's file server hides Git metadata and repository setup files. Do not place 
 
 ## Content status
 
-The site has 13 local BeerXML recipes and 26 historical news posts with full article text wired from the news index. The photo archive and current officer information have been imported. Historical article images remain embedded from their original public image hosts. The separate legacy member recipe book and a local copy of the membership pamphlet are still migration work.
+The site has 13 local BeerXML recipes and 26 historical news posts with full article text wired from the news index. The photo archive and current officer information have been imported. Historical article images remain embedded from their original public image hosts. The membership pamphlet is available locally at `assets/documents/Manty-Malters-Pamphlet.pdf`. The separate legacy member recipe book is still migration work.
 
 Only publish information intended for the public. Preserve recipe attribution and photo credits when migrating content. Do not invent current meeting details, officers, venues, or calendar identifiers.
 
