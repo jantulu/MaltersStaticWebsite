@@ -120,9 +120,12 @@ async function openRecipe(button) {
       const grid = document.createElement("dl");
       grid.className = "recipe-stats";
       stats.forEach(([label, value]) => {
+        const stat = document.createElement("div");
+        stat.className = "recipe-stat";
         const term = document.createElement("dt"); term.textContent = label;
         const data = document.createElement("dd"); data.textContent = value;
-        grid.append(term, data);
+        stat.append(term, data);
+        grid.append(stat);
       });
       recipeDialogBody.append(grid);
     }
