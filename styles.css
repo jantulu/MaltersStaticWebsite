@@ -485,3 +485,12 @@ h1{font-size:clamp(50px,5.6vw,70px);margin-bottom:13px}
 @media(max-width:850px){.club-shortcuts{grid-template-columns:repeat(3,minmax(0,1fr))}.membership-details-inner{grid-template-columns:1fr;gap:20px}.membership-cost{justify-content:space-between}}
 @media(max-width:760px){.club-shortcuts{grid-template-columns:repeat(2,minmax(0,1fr))}.membership-hero{padding:43px 7% 47px}.membership-benefits{padding:43px 0 46px}.benefit-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.membership-details{padding:34px 7%}.membership-open-house{margin:0 7%;padding:26px 0 38px;display:block}.membership-open-house .under-link{margin-top:12px}}
 @media(max-width:460px){.club-shortcuts{grid-template-columns:1fr 1fr}.membership-hero h1{font-size:44px}.benefit-card{min-height:130px;padding:15px}.benefit-card span{margin-bottom:12px}.benefit-card h3{font-size:15px}.membership-cost{display:grid;justify-items:start;gap:13px}.membership-details h2{font-size:27px}}
+
+
+/* Keep each BeerXML stat label and value together as one grid cell. */
+.recipe-stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+.recipe-stats>.recipe-stat{min-width:0}
+.recipe-stats dd{overflow-wrap:anywhere}
+@media(max-width:600px){
+  .recipe-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
