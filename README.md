@@ -4,7 +4,7 @@ A responsive static website for the Manty Malters homebrew club. It uses plain H
 
 ## Pages and editing
 
-- The homepage links to meetings, club information, news, recipes, and photos.
+- The homepage links to meetings, membership information, club resources, news, recipes, and photos.
 - The recipe library displays BeerXML details in a browser dialog and keeps the original XML download available.
 - Contributors can propose changes in GitHub using repository permissions and pull requests. They do not need access to the host machine.
 
@@ -25,6 +25,6 @@ Caddy's file server hides Git metadata and repository setup files. Do not place 
 
 ## Content status
 
-The site has 13 local BeerXML recipes and an index of 26 dated news posts. The news page currently preserves titles and dates; full post bodies and images are still being migrated into local files. The complete photo archive, member recipe book, club pamphlet, and current officer information also need to be imported before the old hosting is retired. Until then, these are clearly marked as migration work and the pages do not depend on links to the old site.
+The site has 13 local BeerXML recipes and an index of 26 dated news posts. The news page currently preserves titles and dates; full post bodies and images are still being migrated into local files. The complete photo archive, member recipe book, and current officer information still need to be imported before the old hosting is retired. The membership page summarizes benefits from the original club pamphlet and links to its current PDF while that file awaits local migration. Until then, these are clearly marked as migration work and the pages do not depend on links to the old site.
 
 Only publish information intended for the public. Preserve recipe attribution and photo credits when migrating content. Do not invent current meeting details, officers, venues, or calendar identifiers.
