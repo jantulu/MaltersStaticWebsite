@@ -35,7 +35,6 @@ body:
     attributes:
       label: Story
       description: Plain text, no HTML. Separate paragraphs with a blank line.
-      render: text
     validations:
       required: true
   - type: input
