@@ -35,4 +35,6 @@ Only publish information intended for the public. Preserve recipe attribution an
 2. A club maintainer reviews the issue. When it is ready, a repository owner, member, or collaborator comments exactly `/publish`.
 3. GitHub Actions creates a **draft pull request** that adds the item to `news.html` and `news-archive.html`, then posts its link on the issue. Review and merge the pull request to publish. The issue closes when its linked pull request is merged.
 
+Before first use, a repository administrator must enable **Allow GitHub Actions to create and approve pull requests** in **Settings → Actions → General**; the workflow uses the repository's built-in token.
+
 The form supports an optional related HTTPS link and an optional photo attachment. For a photo, attach it to the GitHub issue and paste the resulting GitHub attachment URL into the form; add descriptive alt text and preserve photo credit. The workflow stores accepted photos in `assets/news/`. Only publish content intended for the public.
