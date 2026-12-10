@@ -28,14 +28,15 @@ def sections(body):
         match = re.match(r"^###\s+(.+?)\s*$", line)
         if match:
             if current is not None:
-                found[current] = "\n".join(lines).strip()
+                value = "\n".join(lines).strip()
+                found[current] = "" if value == "_No response_" else value
             current, lines = match.group(1).strip(), []
         elif current is not None:
             lines.append(line)
     if current is not None:
-        found[current] = "\n".join(lines).strip()
+        value = "\n".join(lines).strip()
+        found[current] = "" if value == "_No response_" else value
     return found
-
 
 def required(fields, key):
     value = fields.get(key, "").strip()
