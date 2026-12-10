@@ -37,7 +37,10 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git switch -c "$branch"
-          git add news.html news-archive.html assets/news
+          git add news.html news-archive.html
+          if [ -d assets/news ]; then
+            git add assets/news
+          fi
           git commit -m "Add news update from issue #${ISSUE_NUMBER}"
           git push --force-with-lease origin "$branch"
           title="${ISSUE_TITLE#News update: }"
