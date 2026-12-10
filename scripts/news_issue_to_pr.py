@@ -25,15 +25,15 @@ def sections(body):
     current = None
     lines = []
     for line in body.splitlines():
-        match = re.match(r"^###\\s+(.+?)\\s*$", line)
+        match = re.match(r"^###\s+(.+?)\s*$", line)
         if match:
             if current is not None:
-                found[current] = "\\n".join(lines).strip()
+                found[current] = "\n".join(lines).strip()
             current, lines = match.group(1).strip(), []
         elif current is not None:
             lines.append(line)
     if current is not None:
-        found[current] = "\\n".join(lines).strip()
+        found[current] = "\n".join(lines).strip()
     return found
 
 
@@ -54,8 +54,8 @@ def safe_url(value, hosts=None):
 
 
 def paragraphs(value):
-    blocks = [part.strip() for part in re.split(r"\\n\\s*\\n", value.strip()) if part.strip()]
-    return "".join("<p>" + escape(part).replace("\\n", "<br>") + "</p>" for part in blocks)
+    blocks = [part.strip() for part in re.split(r"\n\s*\n", value.strip()) if part.strip()]
+    return "".join("<p>" + escape(part).replace("\n", "<br>") + "</p>" for part in blocks)
 
 
 def download_photo(url, issue_number):
