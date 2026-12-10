@@ -14,7 +14,7 @@ jobs:
     if: >-
       github.event.issue.pull_request == null &&
       github.event.issue.state == 'open' &&
-      startsWith(github.event.issue.title, 'News update: ') &&
+      startsWith(github.event.issue.title, 'News update:') &&
       github.event.comment.body == '/publish' &&
       contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.comment.author_association)
     runs-on: ubuntu-latest
