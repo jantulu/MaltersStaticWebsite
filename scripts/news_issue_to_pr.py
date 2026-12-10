@@ -85,8 +85,8 @@ def main():
     issue = event["issue"]
     issue_number = int(issue["number"])
     title = issue["title"].strip()
-    if not title.startswith("News update: "):
-        raise ValueError("Issue title must start with 'News update: '.")
+    if not title.startswith("News update:"):
+        raise ValueError("Issue title must start with 'News update:'.")
     fields = sections(issue.get("body") or "")
     headline = required(fields, "Headline")
     summary = required(fields, "Summary")
